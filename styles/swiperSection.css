@@ -1,0 +1,187 @@
+.kredit-swiper-wrapper {
+    position: relative;
+    width: 100%;
+    margin: 0 auto;
+    padding-bottom: 60px;
+    padding-inline: clamp(16px, 4vw, 100px);
+}
+
+.kreditSwiper {
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+}
+
+.kredit-slide-item.swiper-slide {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    flex-shrink: 0;
+    box-sizing: border-box;
+    margin-block: 60px;
+    background-color: #f7f9fc;
+    border-radius: 25px;
+    overflow: hidden;
+    min-height: 500px;
+}
+
+.kredit-text-content {
+    flex: 1;
+    padding: clamp(32px, 6vw, 100px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.kredit-badge {
+    font-size: 15px;
+    padding: 2.5px 14.5px;
+    background-color: #003978;
+    color: white;
+    font-weight: normal;
+    border-radius: 8px;
+}
+
+.kredit-title {
+    font-size: 30px;
+    color: #3C3C3C;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.kredit-description {
+    font-size: 17px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.kredit-more-btn {
+    padding: 14px 28px;
+    background-color: #003978;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.3s ease;
+    margin-top: 50px;
+}
+
+#slider-btn {
+    padding: 14px 28px;
+    background-color: #003978;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.3s ease;
+    margin-bottom: 85px;
+}
+
+.kredit-more-btn:hover {
+    background-color: #0053b2;
+}
+
+.kredit-image-content {
+    flex: 1;
+    display: flex;
+    position: relative;
+}
+
+.kredit-image-content img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.cloud-message {
+    position: absolute;
+    padding: 25px;
+    border-radius: 25px;
+    bottom: 0;
+    margin-left: 80px;
+    margin-bottom: 30px;
+    z-index: 1000;
+    background-color: white;
+}
+
+.kredit-navigation-btns {
+    position: absolute;
+    bottom: 25%;
+    display: flex;
+    right: 10%;
+    gap: 15px;
+    justify-content: flex-start;
+    z-index: 1000;
+}
+
+.kredit-navigation-btns button {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 2px solid #8fc3ff;
+    background-color: white;
+    color: #003978;
+    font-size: 18px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.kredit-navigation-btns button:hover {
+    border-color: #003978;
+    background-color: #f7f9fc;
+}
+
+@media (max-width: 1024px) {
+    .kredit-slide-item.swiper-slide {
+        min-height: 420px;
+    }
+
+    .kredit-navigation-btns {
+        right: 24px;
+        bottom: 24px;
+    }
+}
+
+@media (max-width: 768px) {
+    .kredit-slide-item.swiper-slide {
+        flex-direction: column;
+        min-height: 0;
+    }
+
+    .kredit-text-content {
+        padding: 28px 20px 20px;
+    }
+
+    .kredit-image-content {
+        min-height: 260px;
+    }
+
+    .cloud-message {
+        position: relative;
+        margin: 16px 20px 0;
+    }
+
+    .kredit-navigation-btns {
+        position: static;
+        margin: 16px 20px 24px;
+        justify-content: flex-start;
+    }
+
+    .kredit-more-btn,
+    #slider-btn {
+        width: 100%;
+        margin-top: 24px;
+        margin-bottom: 0;
+    }
+}

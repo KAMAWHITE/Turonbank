@@ -1,0 +1,116 @@
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+.card-container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 40px;
+    padding: 10px;
+    box-sizing: border-box;
+    margin: 0 auto;
+    background-color: white;
+}
+
+.card-item {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    grid-column: span 2;
+    background-color: #F6F7F9;
+    border-radius: 24px;
+    overflow: hidden;
+    position: relative;
+    justify-content: space-between;
+}
+
+.card-container > .card-item:nth-child(5n + 4),
+.card-container > .card-item:nth-child(5n + 5) {
+    grid-column: span 3;
+}
+
+.card-item:hover {
+    scale: 105%;
+    transition: 0.3s;
+    background-color: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card-title {
+    display: flex;
+    padding: 24px 60px 0px 60px;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.card-title h3 {
+    font-size: 22px;
+    font-weight: bold;
+    line-height: 32px;
+    margin: 0 0 8px 0;
+}
+
+.card-title h3:hover {
+    color: #003978;
+}
+
+.card-title p {
+    margin: 0;
+    font-size: 19px;
+    line-height: 22px;
+    color: #4B4B4B;
+}
+
+.card-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-top: auto;
+}
+
+.card-item button {
+    position: absolute;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    padding: 12px 30px;
+    background-color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    font-weight: 500;
+}
+
+.card-image-box button {
+    display: flex;
+    gap: 10px;
+    color: #3995ff;
+    border: 1px solid #3995ff;
+}
+
+.card-image-box button:hover {
+    color: #003978;
+    border: 1px solid #003978;
+}
+
+@media (max-width: 768px) {
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    .card-item {
+        width: 100%;
+        grid-column: auto;
+    }
+
+    .card-container > .card-item:nth-child(5n + 4),
+    .card-container > .card-item:nth-child(5n + 5) {
+        grid-column: auto;
+    }
+}

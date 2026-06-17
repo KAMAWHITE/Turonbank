@@ -1,0 +1,242 @@
+.swiper-main-wrapper .card-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.swiper-main-wrapper .card-container .card-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.swiper-main-wrapper .card-container .card-image img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    aspect-ratio: 6 / 5;
+    object-fit: cover;
+}
+
+.swiper-main-wrapper .card-container .card-info {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    padding: 60px;
+    background-color: #f1f1f1;
+    border-radius: 25px;
+    row-gap: 10px;
+}
+
+.swiper-main-wrapper .card-container .card-info h5 {
+    font-size: 15px;
+    padding: 2.5px 14.5px;
+    background-color: #003978;
+    color: white;
+    font-weight: normal;
+    border-radius: 8px;
+}
+
+.swiper-main-wrapper .card-container .card-info h1 {
+    font-size: 40px;
+    color: #3C3C3C;
+}
+
+.swiper-main-wrapper .card-container ul {
+    margin-left: 20px;
+    font-size: 20px;
+    padding-bottom: 50px;
+    border-bottom: 2px solid #c4ccdb;
+}
+
+.swiper-main-wrapper .card-container p {
+    font-size: 20px;
+    border-bottom: 2px solid #c4ccdb;
+}
+
+.swiper-main-wrapper .card-container .payment-info {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+    color: #3c3c3c;
+}
+
+.swiper-main-wrapper .card-container .payment-info h1 {
+    font-weight: normal;
+    font-size: 30px;
+}
+
+.swiper-main-wrapper .card-container .payment-info p {
+    font-size: 13px;
+    border-bottom: #003978;
+}
+
+.swiper-main-wrapper .card-container .life-card {
+    padding-left: 30px;
+    border-left: 2px solid #c4ccdb;
+}
+
+.swiper-main-wrapper .card-container .card-btns {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.swiper-main-wrapper .card-container .card-info-btns {
+    display: flex;
+    gap: 15px;
+}
+
+.swiper-main-wrapper .card-container .card-info-btns button {
+    padding-inline: 28px;
+    padding-block: 12px;
+    border-radius: 25px;
+    font-size: 16px;
+}
+
+.swiper-main-wrapper .card-container .card-info-btns button i {
+    margin-left: 5px;
+}
+
+.swiper-main-wrapper .card-container .card-info-btns .left {
+    background-color: #003978;
+    color: white;
+    border: 2px solid #003978;
+}
+
+.swiper-main-wrapper .card-container .card-info-btns .right {
+    border: 2px solid #8fc3ff;
+    color: #003978;
+    background-color: white;
+}
+
+.swiper-main-wrapper .card-container .card-info-btns .right:hover {
+    border: 2px solid #003978;
+}
+
+.swiper-main-wrapper .card-container .carousel-btns {
+    display: flex;
+    margin-right: 10px;
+    gap: 15px;
+}
+
+.swiper-main-wrapper .card-container .carousel-btns button {
+    padding: 8px 10px;
+    border-radius: 100%;
+    border: 2px solid #8fc3ff;
+    color: #003978;
+    background-color: white;
+}
+
+.swiper-main-wrapper .card-container .carousel-btns button:hover {
+    border: 2px solid #003978;
+}
+
+.swiper-main-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.cardSwiper {
+    width: 100%;
+    height: auto;
+}
+
+.swiper-main-wrapper .card-container.swiper-slide {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    flex-shrink: 0;
+    height: auto;
+}
+
+.global-carousel-btns {
+    position: absolute;
+    bottom: 72px;
+    right: 60px;
+    display: flex;
+    gap: 15px;
+    z-index: 10;
+}
+
+.global-carousel-btns button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    border: 2px solid #8fc3ff;
+    color: #003978;
+    background-color: white;
+    cursor: pointer;
+    transition: border 0.3s ease;
+}
+
+.global-carousel-btns button:hover {
+    border: 2px solid #003978;
+}
+
+.global-carousel-btns button img {
+    width: 16px;
+    height: 16px;
+}
+
+@media (max-width: 992px) {
+    .swiper-main-wrapper .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    .swiper-main-wrapper .card-container .card-info {
+        padding: 32px 24px;
+    }
+
+    .swiper-main-wrapper .card-container .card-info h1 {
+        font-size: 32px;
+    }
+
+    .swiper-main-wrapper .card-container ul,
+    .swiper-main-wrapper .card-container p {
+        font-size: 18px;
+    }
+
+    .swiper-main-wrapper .card-container .card-btns {
+        flex-direction: column;
+        gap: 16px;
+        align-items: stretch;
+    }
+
+    .swiper-main-wrapper .card-container .card-info-btns,
+    .swiper-main-wrapper .card-container .carousel-btns {
+        width: 100%;
+        justify-content: space-between;
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 640px) {
+    .swiper-main-wrapper .card-container .card-info {
+        padding: 24px 18px;
+    }
+
+    .swiper-main-wrapper .card-container .card-info h1 {
+        font-size: 28px;
+    }
+
+    .swiper-main-wrapper .card-container .card-info-btns {
+        flex-direction: column;
+    }
+
+    .swiper-main-wrapper .card-container .card-info-btns button,
+    .swiper-main-wrapper .card-container .carousel-btns button {
+        width: 100%;
+    }
+
+    .global-carousel-btns {
+        position: static;
+        margin-top: 16px;
+        justify-content: flex-start;
+    }
+}

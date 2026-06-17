@@ -1,0 +1,409 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Manrope', sans-serif;
+}
+
+.calculator-wrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 16px 0;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.calc-top-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 24px;
+    padding: 0 4px;
+}
+
+.calc-top-header h2 {
+    font-size: 40px;
+    font-weight: 800;
+    color: #002754;
+}
+
+.main-toggle {
+    display: flex;
+    background: white;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 50px;
+    overflow: hidden;
+    padding: 4px;
+    gap: 2px;
+}
+
+.main-toggle-btn {
+    border: none;
+    background: transparent;
+    padding: 10px 26px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #64748b;
+    cursor: pointer;
+    border-radius: 50px;
+    font-family: 'Manrope', sans-serif;
+    transition: all 0.25s ease;
+}
+
+.main-toggle-btn.active {
+    background: #003978;
+    color: #fff;
+}
+
+.sub-tabs-container {
+    display: flex;
+    gap: 24px;
+    border-bottom: 2px solid #e2e8f0;
+    margin-bottom: 36px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 0;
+}
+
+.sub-tab {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 600;
+    color: #64748b;
+    cursor: pointer;
+    padding-bottom: 14px;
+    position: relative;
+    white-space: nowrap;
+    gap: 8px;
+    transition: color 0.2s;
+}
+
+.sub-tab img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.sub-tab.active {
+    color: #003978;
+}
+
+.sub-tab.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: #003978;
+    border-radius: 2px;
+}
+
+.calc-main-card {
+    width: 100%;
+    min-width: 0;
+    background: #fff;
+    border-radius: 32px;
+    padding: clamp(20px, 4vw, 40px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.10);
+}
+
+.calc-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 56px;
+}
+
+.range-group {
+    margin-bottom: 18px;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.bg-color {
+    background: #EEF6FF;
+    border-radius: 16px;
+    padding: 14px 20px 10px 20px;
+}
+
+.range-label-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 6px;
+}
+
+.range-label-row>span:first-child {
+    font-size: 15px;
+    color: #475569;
+    font-weight: 500;
+}
+
+.range-value {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.input-display-box {
+    display: flex;
+    align-items: center;
+}
+
+.input-display-box input {
+    border: none;
+    background: transparent;
+    font-size: 20px;
+    font-weight: 700;
+    color: #0f172a;
+    text-align: right;
+    width: 160px;
+    outline: none;
+    font-family: 'Manrope', sans-serif;
+}
+
+.input-display-box span {
+    font-size: 16px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-left: 4px;
+}
+
+input[type="range"] {
+    -webkit-appearance: none;
+    width: 100%;
+    height: 4px;
+    background: #cbd5e1;
+    border-radius: 2px;
+    outline: none;
+    margin: 10px 0 6px 0;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #003978;
+    cursor: pointer;
+    border: 4px solid #fff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+    transition: transform 0.1s;
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+    transform: scale(1.15);
+}
+
+.range-limits {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #94a3b8;
+    margin-top: 6px;
+    padding: 0 2px;
+}
+
+.calc-actions-left {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 28px;
+}
+
+.btn-outline-blue {
+    border: 1.5px solid #cbd5e1;
+    background: #fff;
+    padding: 11px 22px;
+    border-radius: 100px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #003978;
+    cursor: pointer;
+    font-family: 'Manrope', sans-serif;
+}
+
+.btn-link-blue {
+    border: none;
+    background: #003978;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 11px 22px;
+    border-radius: 25px;
+    font-family: 'Manrope', sans-serif;
+}
+
+.calc-results {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.result-item {
+    margin-bottom: 24px;
+}
+
+.result-item h3 {
+    font-size: 36px;
+    font-weight: 800;
+    color: #1e293b;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.result-title {
+    font-size: 14px;
+    color: #64748b;
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 500;
+}
+
+.result-value {
+    font-size: 44px;
+    font-weight: 800;
+    color: #003978;
+    line-height: 1.1;
+}
+
+.result-value .currency-label {
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.result-sub-value {
+    font-size: 30px;
+    font-weight: 800;
+    color: #0f172a;
+    margin: 0;
+}
+
+.action-buttons-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: auto;
+    padding-top: 16px;
+}
+
+.btn-filled-blue {
+    background: #003978;
+    color: #fff;
+    border: none;
+    padding: 18px;
+    border-radius: 16px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-family: 'Manrope', sans-serif;
+    transition: background 0.2s;
+}
+
+.btn-filled-blue:hover {
+    background: #002754;
+}
+
+.btn-secondary-white {
+    background: #fff;
+    color: #003978;
+    border: 1.5px solid #e2e8f0;
+    padding: 18px;
+    border-radius: 16px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-family: 'Manrope', sans-serif;
+    transition: background 0.2s;
+}
+
+.btn-secondary-white:hover {
+    background: #f1f5f9;
+}
+
+.calc-disclaimer {
+    font-size: 12px;
+    color: #94a3b8;
+    line-height: 1.5;
+    margin-top: 16px;
+}
+
+@media (max-width: 768px) {
+    .calculator-wrapper {
+        padding-top: 28px;
+    }
+
+    .calc-top-header {
+        flex-wrap: wrap;
+    }
+
+    .calc-body {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .calc-actions-left {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .main-toggle {
+        width: 100%;
+    }
+
+    .main-toggle-btn {
+        flex: 1;
+        padding: 10px 12px;
+    }
+
+    .btn-outline-blue,
+    .btn-link-blue,
+    .btn-filled-blue,
+    .btn-secondary-white {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .calc-top-header h2 {
+        font-size: 28px;
+    }
+
+    .result-value {
+        font-size: 32px;
+    }
+
+    .result-sub-value {
+        font-size: 24px;
+    }
+
+    .input {
+        padding: 4px 12px 4px 14px;
+        border-radius: 16px;
+    }
+
+    .input input {
+        width: 100%;
+        font-size: 18px;
+    }
+}
